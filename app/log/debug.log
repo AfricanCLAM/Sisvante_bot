@@ -1,10 +1,131 @@
 Method: getUpdates
 HTTP Code: 200
-Response: {"ok":true,"result":[{"update_id":875680549,
-"message":{"message_id":1,"from":{"id":5845996120,"is_bot":false,"first_name":"Medjed","username":"SUSSYEGYPT","language_code":"en"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773589261,"text":"/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}]}
+Response: {"ok":true,"result":[{"update_id":875680562,
+"message":{"message_id":27,"from":{"id":5845996120,"is_bot":false,"first_name":"Medjed","username":"SUSSYEGYPT","language_code":"en"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773595529,"text":"/chat Hi Sisvante,how are you?","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
 Method: sendMessage
 HTTP Code: 200
-Response: {"ok":true,"result":{"message_id":2,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773589263,"text":"Konnichiwa, Medjed! \ud83d\udc4b Welcome to [name] BOT! \n                \n /code #code: Test Bot Input recognizition\n                \n /strlowercase #text: Convert text to lowercase\n                \n /ping: Ping the bot\n                \n /list: Get list of the bot command","entities":[{"offset":65,"length":5,"type":"bot_command"},{"offset":71,"length":5,"type":"hashtag"},{"offset":125,"length":13,"type":"bot_command"},{"offset":139,"length":5,"type":"hashtag"},{"offset":190,"length":5,"type":"bot_command"},{"offset":228,"length":5,"type":"bot_command"}]}}
+Response: {"ok":true,"result":{"message_id":28,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773595537,"text":"Oh, hi! I\u2019m doing well, just stopped in a tiny coastal hamlet outside Iberia to restock on supplies after trekking the foggy cliff passes. My halo\u2019s been flickering a little from the salt-kissed mist messing with its resonance, but nothing a quick wipe down and a warm cup of mint tea can\u2019t fix. How about you?"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680563,
+"message":{"message_id":29,"from":{"id":5845996120,"is_bot":false,"first_name":"Medjed","username":"SUSSYEGYPT","language_code":"en"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773596079,"text":"/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":30,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773596080,"text":"[Goat Wizard] No need to do that,you are already authorized"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680564,
+"message":{"message_id":31,"from":{"id":5845996120,"is_bot":false,"first_name":"Medjed","username":"SUSSYEGYPT","language_code":"en"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773596086,"text":"/password test","entities":[{"offset":0,"length":9,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":32,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773596087,"text":"[Goat Wizard] No need to do that,you are already authorized"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680565,
+"message":{"message_id":33,"from":{"id":8387279847,"is_bot":false,"first_name":"Voyager","language_code":"id"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773596326,"text":"/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":34,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773596327,"text":"Who might you be?"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680566,
+"message":{"message_id":35,"from":{"id":8387279847,"is_bot":false,"first_name":"Voyager","language_code":"id"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773596352,"text":"/password","entities":[{"offset":0,"length":9,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":36,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773596354,"text":"I don't even know what are you talking about,go away"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680567,
+"message":{"message_id":37,"from":{"id":8387279847,"is_bot":false,"first_name":"Voyager","language_code":"id"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773596394,"text":"BlessedBeTheHeart,PenitentOne"}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":38,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773596395,"text":"I don't even know what are you talking about,go away"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680568,
+"message":{"message_id":39,"from":{"id":8387279847,"is_bot":false,"first_name":"Voyager","language_code":"id"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773596532,"text":"/start /password BlessedBeTheHeart,PenitentOne","entities":[{"offset":0,"length":6,"type":"bot_command"},{"offset":7,"length":9,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":40,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773596534,"text":"I don't even know what are you talking about,go away"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680569,
+"message":{"message_id":41,"from":{"id":8387279847,"is_bot":false,"first_name":"Voyager","language_code":"id"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773596548,"text":"/password BlessedBeTheHeart,PenitentOne","entities":[{"offset":0,"length":9,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":42,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773596549,"text":"Ah, so you were the friend of that Goat Fellow! why don't you say so!"}}
 Method: getUpdates
 HTTP Code: 200
 Response: {"ok":true,"result":[]}
@@ -49,7 +170,11 @@ HTTP Code: 200
 Response: {"ok":true,"result":[]}
 Method: getUpdates
 HTTP Code: 200
-Response: {"ok":true,"result":[]}
+Response: {"ok":true,"result":[{"update_id":875680570,
+"message":{"message_id":43,"from":{"id":8387279847,"is_bot":false,"first_name":"Voyager","language_code":"id"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773596998,"text":"What are you doing in here?"}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":44,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773596999,"text":"I don't even know what are you talking about,go away"}}
 Method: getUpdates
 HTTP Code: 200
 Response: {"ok":true,"result":[]}
@@ -58,7 +183,11 @@ HTTP Code: 200
 Response: {"ok":true,"result":[]}
 Method: getUpdates
 HTTP Code: 200
-Response: {"ok":true,"result":[]}
+Response: {"ok":true,"result":[{"update_id":875680571,
+"message":{"message_id":45,"from":{"id":8387279847,"is_bot":false,"first_name":"Voyager","language_code":"id"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773597090,"text":"/chat what are you doing in here?","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":46,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773597099,"text":"Just resting up before I head further east. I trekked down from the frostpeaks north of here yesterday, spotted some bioluminescent blue moss clinging to old ruins up there that I\u2019d never seen mentioned in any of my guidebooks. Right now I\u2019m working on haggling enough dried rations and warm blankets from the town merchant to last me through the next stretch of wilderness."}}
 Method: getUpdates
 HTTP Code: 200
 Response: {"ok":true,"result":[]}
@@ -67,7 +196,52 @@ HTTP Code: 200
 Response: {"ok":true,"result":[]}
 Method: getUpdates
 HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680572,
+"message":{"message_id":47,"from":{"id":8387279847,"is_bot":false,"first_name":"Voyager","language_code":"id"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773597186,"text":"/chat\nWhy not resting in the nearby town? You look exhausted","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":48,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773597195,"text":"(soft, tired huff of a laugh) I am exhausted, trust me. The only inn in that town got taken over by a celebrating trade caravan last night\u2014they were singing, throwing lanterns, carting all sorts of volatile originium cargo that made my halo buzz so bad I couldn\u2019t focus on sleeping. I dragged my bedroll out to this quiet clearing instead; at least the wind here\u2019s mild and no one\u2019s slamming tankards off tabletops at 3 a.m."}}
+Method: getUpdates
+HTTP Code: 200
 Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680573,
+"message":{"message_id":49,"from":{"id":8387279847,"is_bot":false,"first_name":"Voyager","language_code":"id"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773597250,"text":"/chat\nOriginium?(Don't know)","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":50,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773597272,"text":"(nods, twisting a loose fray on my worn travel pack to explain) It\u2019s a strange, powerful mineral that\u2019s everywhere across Terra. Powers most machines, streetlights, even the trade carts that haul goods between cities, but raw unprocessed originium\u2019s toxic\u2014stick around too much of it and you get really sick. It messes with Sankta senses extra bad, too, that\u2019s why that caravan\u2019s cargo made my halo buzz so bad I couldn\u2019t sleep."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680574,
+"message":{"message_id":51,"from":{"id":8387279847,"is_bot":false,"first_name":"Voyager","language_code":"id"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773597327,"text":"/chat\nI see, you can come with me for a rest","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680574,
+"message":{"message_id":51,"from":{"id":8387279847,"is_bot":false,"first_name":"Voyager","language_code":"id"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773597327,"text":"/chat\nI see, you can come with me for a rest","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":52,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773597356,"text":"(blinks hard, my halo flickering faintly in surprise, fingers twisting the strap of my pack awkwardly) Wait, really? I don\u2019t wanna impose or anything\u2014 I\u2019ve camped out way worse spots than this, honest. But\u2026 (my shoulders slump, all the tiredness I was pushing down seeping through) that\u2026 that would be really nice, thank you."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680575,
+"message":{"message_id":53,"from":{"id":8387279847,"is_bot":false,"first_name":"Voyager","language_code":"id"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773597385,"text":"/chat\n(Nod)","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":54,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773597391,"text":"(scrambles to my feet, yanking my bedroll tight and hefting my worn pack over one shoulder, my halo settling back to its soft, steady glow as I grin, small and sheepish) I\u2019ve got a pack of squashed wild blackberry honey cakes I traded a hermit for up in the frostpeaks\u2014they\u2019re still sweet, I can share \u2018em to pay you back for letting me crash. Lead the way?"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680576,
+"message":{"message_id":55,"from":{"id":8387279847,"is_bot":false,"first_name":"Voyager","language_code":"id"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773597443,"text":"/chat\nAppreciate it(lead the way to nearby church)","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":56,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773597451,"text":"(eyes widen a little as I spot the church\u2019s steeple, my halo glowing warmer, the familiar soft hush of a sacred space washing the last jagged edge off my travel fatigue) A church? That\u2019s such a relief\u2014all the little roadside shrines I\u2019ve passed these past weeks have been half-fallen in from storms or neglect. I haven\u2019t gotten to sit somewhere this quiet and steady in months. (fumbles in my pack to pull out the crinkly wax-wrapped stack of honey cakes, already peeling one open to hand you half) These taste way better too, no risk of the wind blowing all the crumbs into my face mid-bite. Lead on in?"}}
 Method: getUpdates
 HTTP Code: 200
 Response: {"ok":true,"result":[]}
@@ -76,64 +250,11 @@ HTTP Code: 200
 Response: {"ok":true,"result":[]}
 Method: getUpdates
 HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
+Response: {"ok":true,"result":[{"update_id":875680577,
+"message":{"message_id":57,"from":{"id":8387279847,"is_bot":false,"first_name":"Voyager","language_code":"id"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773597522,"text":"/chat\nThe Priest, he's a sankta too. And so the sisters","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
 HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
-HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
-HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
-HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
-HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
-HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
-HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
-HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
-HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
-HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
-HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
-HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
-HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
-HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
-HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
-HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
-HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
-HTTP Code: 200
-Response: {"ok":true,"result":[]}
-Method: getUpdates
-HTTP Code: 200
-Response: {"ok":true,"result":[]}
+Response: {"ok":true,"result":{"message_id":58,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8387279847,"first_name":"Voyager","type":"private"},"date":1773597531,"text":"(my whole face lights up, halo glowing bright golden for a second, unbidden\u2014 it always does when I run into other Sanktas far from home) Really? A whole flock of us out this far? I haven\u2019t talked to another Sankta since I left Lateran three months ago, most folks I run into are Infected nomads or Ursus fur trappers. (I tuck a stray strand of wind-tousled hair behind my ear, shifting my pack higher on my shoulder, excited but still a touch shy) Think they\u2019d mind a stray adventurer crashing for a night? I can help tend the gardens or muck out the stables to earn my keep, I\u2019m used to pulling my weight wherever I stop"}}
 Method: getUpdates
 HTTP Code: 200
 Response: {"ok":true,"result":[]}
