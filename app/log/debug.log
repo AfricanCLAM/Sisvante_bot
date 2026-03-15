@@ -1,0 +1,145 @@
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680549,
+"message":{"message_id":1,"from":{"id":5845996120,"is_bot":false,"first_name":"Medjed","username":"SUSSYEGYPT","language_code":"en"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773589261,"text":"/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":2,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773589263,"text":"Konnichiwa, Medjed! \ud83d\udc4b Welcome to [name] BOT! \n                \n /code #code: Test Bot Input recognizition\n                \n /strlowercase #text: Convert text to lowercase\n                \n /ping: Ping the bot\n                \n /list: Get list of the bot command","entities":[{"offset":65,"length":5,"type":"bot_command"},{"offset":71,"length":5,"type":"hashtag"},{"offset":125,"length":13,"type":"bot_command"},{"offset":139,"length":5,"type":"hashtag"},{"offset":190,"length":5,"type":"bot_command"},{"offset":228,"length":5,"type":"bot_command"}]}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
