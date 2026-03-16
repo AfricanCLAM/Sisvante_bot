@@ -1,3 +1,4 @@
 .env
 vendor/
 database/bot.db
+app/log/*.log

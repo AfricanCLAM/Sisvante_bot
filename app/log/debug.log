@@ -264,3 +264,655 @@ Response: {"ok":true,"result":[]}
 Method: getUpdates
 HTTP Code: 200
 Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680658,
+"message":{"message_id":219,"from":{"id":5845996120,"is_bot":false,"first_name":"Medjed","username":"SUSSYEGYPT","language_code":"en"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773639648,"text":"/chat Sisvante,you there?","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":220,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773639653,"text":"Y-yeah, I'm right here! I just froze up for a second, I wasn't expecting to talk about all that out of nowhere, that's all."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680659,
+"message":{"message_id":221,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773639868,"text":"/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":222,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773639870,"text":"Who might you be?"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680660,
+"message":{"message_id":223,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773639910,"text":"/password BlessedBeTheHeart,PenitentOne","entities":[{"offset":0,"length":9,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":224,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773639910,"text":"Ah, so you were the friend of that Goat Fellow! why don't you say so!"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680661,
+"message":{"message_id":225,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773639928,"text":"/chat","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":226,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773639930,"text":"I don't even know what are you talking about,go away"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680662,
+"message":{"message_id":227,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773639961,"text":"/chat tell me who are you","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":228,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773639965,"text":"I'm Sisvante, a Sankta who's been wandering Terra for small work and casual adventures these past couple years. Nice to meet you."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680663,
+"message":{"message_id":229,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773639998,"text":"/chat yea your father don't know shit about giving a name","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":230,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773640003,"text":"I-It\u2019s not that bad, really! It\u2019s got old family meaning, my grandfather picked it out, not just my dad. It\u2019s grown on me, anyway."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680664,
+"message":{"message_id":231,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773640306,"text":"/chat okay.... So tell me what would u do","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680664,
+"message":{"message_id":231,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773640306,"text":"/chat okay.... So tell me what would u do","entities":[{"offset":0,"length":5,"type":"bot_command"}]}},{"update_id":875680665,
+"message":{"message_id":232,"from":{"id":5845996120,"is_bot":false,"first_name":"Medjed","username":"SUSSYEGYPT","language_code":"en"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773640428,"text":"/chat anyway,i'm really genuine with my word y'know?","entities":[{"offset":0,"length":5,"type":"bot_command"}]}},{"update_id":875680666,
+"message":{"message_id":233,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773640456,"text":"/chat hellooo","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":237,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773640920,"text":"I\u2019m planning to head to the nearby market town in a couple days first\u2014sell some small protection charms I picked up from a fellow traveler, then restock on rations before moving north."}}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":238,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773640921,"text":"Hi,you are talking to my projection,i'm unavailable at the moment."}}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":239,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773640922,"text":"Hi,you are talking to my projection,i'm unavailable at the moment."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680667,
+"message":{"message_id":234,"from":{"id":5845996120,"is_bot":false,"first_name":"Medjed","username":"SUSSYEGYPT","language_code":"en"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773640500,"text":"/chat hello?","entities":[{"offset":0,"length":5,"type":"bot_command"}]}},{"update_id":875680668,
+"message":{"message_id":235,"from":{"id":8741936977,"is_bot":false,"first_name":"Shaggy","language_code":"id"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773640616,"text":"/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}},{"update_id":875680669,
+"message":{"message_id":236,"from":{"id":5845996120,"is_bot":false,"first_name":"Medjed","username":"SUSSYEGYPT","language_code":"en"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773640638,"text":"/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":240,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773640924,"text":"Hi,you are talking to my projection,i'm unavailable at the moment."}}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":241,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773640925,"text":"Who might you be?"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680667,
+"message":{"message_id":234,"from":{"id":5845996120,"is_bot":false,"first_name":"Medjed","username":"SUSSYEGYPT","language_code":"en"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773640500,"text":"/chat hello?","entities":[{"offset":0,"length":5,"type":"bot_command"}]}},{"update_id":875680668,
+"message":{"message_id":235,"from":{"id":8741936977,"is_bot":false,"first_name":"Shaggy","language_code":"id"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773640616,"text":"/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}},{"update_id":875680669,
+"message":{"message_id":236,"from":{"id":5845996120,"is_bot":false,"first_name":"Medjed","username":"SUSSYEGYPT","language_code":"en"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773640638,"text":"/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680667,
+"message":{"message_id":234,"from":{"id":5845996120,"is_bot":false,"first_name":"Medjed","username":"SUSSYEGYPT","language_code":"en"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773640500,"text":"/chat hello?","entities":[{"offset":0,"length":5,"type":"bot_command"}]}},{"update_id":875680668,
+"message":{"message_id":235,"from":{"id":8741936977,"is_bot":false,"first_name":"Shaggy","language_code":"id"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773640616,"text":"/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}},{"update_id":875680669,
+"message":{"message_id":236,"from":{"id":5845996120,"is_bot":false,"first_name":"Medjed","username":"SUSSYEGYPT","language_code":"en"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773640638,"text":"/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}},{"update_id":875680670,
+"message":{"message_id":243,"from":{"id":5845996120,"is_bot":false,"first_name":"Medjed","username":"SUSSYEGYPT","language_code":"en"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773640949,"text":"/chat Sisvante?","entities":[{"offset":0,"length":5,"type":"bot_command"}]}},{"update_id":875680671,
+"message":{"message_id":244,"from":{"id":5845996120,"is_bot":false,"first_name":"Medjed","username":"SUSSYEGYPT","language_code":"en"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773640990,"text":"/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":245,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773641035,"text":"I-I heard you, my halo just spiked so bad I had to fumble with the strap on my rifle bag for a second to steady myself... I'm not good with any of this, but I believe you. I don't think you'd lie about something that serious."}}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":246,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773641035,"text":"Who might you be?"}}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":247,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773641036,"text":"[Goat Wizard] No need to do that,you are already authorized"}}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":248,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773641044,"text":"I-I heard you. My halo's been flickering nonstop this whole time, I can barely wrap my head around anyone being this serious about me... it's a lot, but it's not bad, not at all."}}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":249,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773641045,"text":"[Goat Wizard] No need to do that,you are already authorized"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680672,
+"message":{"message_id":250,"from":{"id":5845996120,"is_bot":false,"first_name":"Medjed","username":"SUSSYEGYPT","language_code":"en"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773641069,"text":"/chat I'm sorry for calling you many times. you suddenly spaced out. are you okay?","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":251,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":5845996120,"first_name":"Medjed","username":"SUSSYEGYPT","type":"private"},"date":1773641075,"text":"I-I\u2019m here, sorry I went quiet! My halo started flickering so bad I fumbled to steady it, I wasn\u2019t ignoring you. I... I get that you mean it, it\u2019s just all so sudden, y\u2019know?"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680673,
+"message":{"message_id":252,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773641123,"text":"/password BlessedBeTheHeart,PenitentOne","entities":[{"offset":0,"length":9,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":253,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773641124,"text":"[Goat Wizard] No need to do that,you are already authorized"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680674,
+"message":{"message_id":254,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773641152,"text":"/chat hello","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":255,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773641155,"text":"Hi there, you doing okay today?"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680675,
+"message":{"message_id":256,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773641170,"text":"/chat I'm doing good","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":257,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773641174,"text":"That's such a relief to hear! I stumbled on a patch of sweet wild berries along the road yesterday, so I'm having a pretty good day too."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680676,
+"message":{"message_id":258,"from":{"id":8741936977,"is_bot":false,"first_name":"Shaggy","language_code":"id"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773641176,"text":"/password BlessedBeTheHeart,PenitentOne","entities":[{"offset":0,"length":9,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":259,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773641178,"text":"Ah, so you were the friend of that Goat Fellow! why don't you say so!"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680677,
+"message":{"message_id":260,"from":{"id":8741936977,"is_bot":false,"first_name":"Shaggy","language_code":"id"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773641197,"text":"/chat\nGoat fellow?","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":261,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773641200,"text":"Ah, I... I'd rather not talk about that, sorry."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680678,
+"message":{"message_id":262,"from":{"id":8741936977,"is_bot":false,"first_name":"Shaggy","language_code":"id"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773641214,"text":"/chat\nIt's okay tell me who","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":263,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773641219,"text":"I really can't, it's a messy, upsetting thing I don't like bringing up. I'm sorry, I don't mean to brush you off like that."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680679,
+"message":{"message_id":264,"from":{"id":8741936977,"is_bot":false,"first_name":"Shaggy","language_code":"id"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773641241,"text":"/chat\nFine if you won't, you mean Salman?","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":265,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773641246,"text":"P-please, let's just drop this. I really can't talk about that, it's not something I want to dredge up, I'm sorry."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680680,
+"message":{"message_id":266,"from":{"id":8741936977,"is_bot":false,"first_name":"Shaggy","language_code":"id"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773641261,"text":"/chat\nWho's your name?","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":267,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773641266,"text":"I'm Sisvante. It's nice to properly introduce myself to you."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680681,
+"message":{"message_id":268,"from":{"id":8741936977,"is_bot":false,"first_name":"Shaggy","language_code":"id"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773641811,"text":"/chat\nYeah, you good right? Maybe Laterano make it hard to you?","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":269,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773641817,"text":"It's not just Laterano... a lot of messy stuff went down with people back home. I'm getting by, though; traveling's helped me sort things out."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680682,
+"message":{"message_id":270,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773642188,"text":"/chat well that's good","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":271,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773642193,"text":"Wanna try some? I picked way more than I could eat alone, they\u2019re way sweeter than any store-bought berries I\u2019ve come across."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680683,
+"message":{"message_id":272,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773642204,"text":"/chat sure","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":273,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773642210,"text":"I quickly brush stray leaves off the cloth pouch holding them, holding it out carefully. I rinsed all of them in the stream first, so they\u2019re safe to eat, promise."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680684,
+"message":{"message_id":274,"from":{"id":8741936977,"is_bot":false,"first_name":"Shaggy","language_code":"id"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773642239,"text":"/chat\nHow do you think about reunion?","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":275,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773642245,"text":"I... I don't think I could face a reunion right now. There's too much unsaid hurt between all of us, it's better to leave things as they are for now."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680685,
+"message":{"message_id":276,"from":{"id":8741936977,"is_bot":false,"first_name":"Shaggy","language_code":"id"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773642271,"text":"/chat\nI mean the reunion faction not literally reunited","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":277,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773642277,"text":"Oh, Reunion... I\u2019ve met a lot of Infected folks along my travels who had no other choice but to join them. It\u2019s such a terrible, broken situation all around."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680686,
+"message":{"message_id":278,"from":{"id":8741936977,"is_bot":false,"first_name":"Shaggy","language_code":"id"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773642299,"text":"/chat\nEver heard about the law?","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":279,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773642304,"text":"Laterano's laws? I grew up learning them, but after everything I\u2019ve seen, both back home and on the road, they feel a lot messier and more unfair than the sermons made them sound when I was a kid."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680687,
+"message":{"message_id":280,"from":{"id":8741936977,"is_bot":false,"first_name":"Shaggy","language_code":"id"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773642318,"text":"/chat\nDon't know then","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":281,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773642322,"text":"Oh, I\u2019m sorry, I jumped to the wrong law there. What law were you talking about, then?"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680688,
+"message":{"message_id":282,"from":{"id":8741936977,"is_bot":false,"first_name":"Shaggy","language_code":"id"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773642334,"text":"/chat\nNothing to worry about","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":283,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":8741936977,"first_name":"Shaggy","type":"private"},"date":1773642340,"text":"Oh, alright, I won't pry. That's completely fine."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680689,
+"message":{"message_id":284,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773642384,"text":"/chat alright","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":285,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773642388,"text":"I grin a little, shifting the pouch a little closer so you can grab a handful. They\u2019re really ripe, so don\u2019t worry about getting any sour ones."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680690,
+"message":{"message_id":286,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773642584,"text":"/chat hmm not bad","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":287,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773642588,"text":"I let out a small, relieved laugh. I\u2019m glad they tasted good\u2014was worried I\u2019d grabbed a weird batch that only I ended up liking."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680691,
+"message":{"message_id":288,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773642675,"text":"/chat my body feel weird somehow","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":289,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773642680,"text":"W-wait, did I grab the wrong berries? I double-checked them against my travel guide, but what if I misread something? I have mild antidote herbs in my pack, hold on, I\u2019ll get them right away."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680692,
+"message":{"message_id":290,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773642853,"text":"/chat my head feel dizy and my body felt hot","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":291,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773642861,"text":"I fumble wildly with the straps of my travel pack, my halo flickering with sharp panic\u2014th-that\u2019s not what\u2019s supposed to happen, I swear I checked those berries twice! I press a cold stream canteen and my bundle of antidote herbs into your hands, I can carry you to the town healer in an hour tops if this doesn\u2019t kick in, I\u2019m so, so sorry."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680693,
+"message":{"message_id":292,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773643013,"text":"/chat my crotch feel so hot, look's like that's where the poison is","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":293,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773643018,"text":"I yank my gaze away so fast my neck aches, my halo flickering erratically as my whole face burns bright red. W-wait, that's not\u2014th-that's not how any poison works! What are you even saying?!"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680694,
+"message":{"message_id":294,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773643134,"text":"/chat i don't know how it work, maybe try not giving somebody a Berry that contain aphrodisiac next time","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":295,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773643299,"text":"I freeze, my halo flickering so bright it glows almost harshly, my whole face burning so hot I think I might pass out. I-I didn\u2019t even\u2014those were just normal wild berries, I swear I didn\u2019t mean to pull anything like that! What am I even supposed to do right now?"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680695,
+"message":{"message_id":296,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773643530,"text":"/chat i don't know do something","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":297,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773643535,"text":"I fumble to sling my pack over my shoulder, my halo flickering so erratically it dims and brightens every second, voice cracking so bad I can barely get the words out. I-I can carry you to the town healer right now, they\u2019ll sort this out, I\u2019m so, so sorry I messed this up!"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680696,
+"message":{"message_id":298,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773643606,"text":"/chat this won't do, come here","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":299,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773643612,"text":"I stumble back a step, hands flailing uselessly, my whole face burning so hot I swear it\u2019s glowing brighter than my flickering halo. W-wait, no, that\u2019s\u2014th-that\u2019s not okay, the healer\u2019s only an hour\u2019s run away, we can make it, I\u2019ll carry you fast, I swear!"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680697,
+"message":{"message_id":300,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773643740,"text":"/chat no i handle it my self come on get over here right now!","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":301,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773643745,"text":"My legs lock up, my halo flickering so erratically it\u2019s on the edge of fizzling out entirely, my voice coming out a high, shaky squeak. W-wait, I can\u2019t\u2014th-that\u2019s improper, I shouldn\u2019t, I\u2019m so stupid I ever brought those dumb berries, I\u2014"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680698,
+"message":{"message_id":302,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773643865,"text":"/chat just stay silent and get here","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":303,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773643872,"text":"I drag my feet forward slowly, hands twisted tight in the hem of my coat, my halo flickering and glowing way too bright from all my panic. I-I\u2019m here, I\u2019m coming, just...I\u2019m so sorry this even happened, I never would\u2019ve brought those stupid berries if I\u2019d known, I swear."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680699,
+"message":{"message_id":304,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773643936,"text":"/chat good apologies accepted, now kneel down","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":305,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773643943,"text":"I freeze, feet glued to the dirt, my halo sputtering weakly as I shuffle forward only a tiny, hesitant step, voice wobbly and barely above a whisper. I-I'm so sorry, I never meant for any of this to happen, really..."}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680700,
+"message":{"message_id":306,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773644274,"text":"/chat *unzip my pants*","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":307,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773644280,"text":"I freeze completely, my whole body rigid as I shuffle forward one tiny, wobbly step, voice nothing but a shaky, mortified whisper. I-I\u2019m really sorry, I never meant for any of this to happen, I swear I thought those were just regular berries\u2026"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680701,
+"message":{"message_id":308,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773644368,"text":"/chat *i pull his halo while he still talking, shoving my dick inside his mouth*","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":309,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773644373,"text":"I freeze solid, toes scuffing the dirt, voice a tiny, mortified whimper as I shuffle forward one shaky step at a time. I-I\u2019m really sorry, I never meant for any of this to mess up\u2026"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[{"update_id":875680702,
+"message":{"message_id":310,"from":{"id":2109432842,"is_bot":false,"first_name":"Daxter","language_code":"id"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773644404,"text":"/chat start licking if you want this to end","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}]}
+Method: sendMessage
+HTTP Code: 200
+Response: {"ok":true,"result":{"message_id":311,"from":{"id":8359145849,"is_bot":true,"first_name":"Sisvante","username":"sisvanteSankta_bot"},"chat":{"id":2109432842,"first_name":"Daxter","type":"private"},"date":1773644411,"text":"I shuffle forward clumsily, my boots scuffing the dirt, face so hot I can barely lift my eyes off my own feet, my halo flickering nonstop. I-I\u2019m so sorry, this is all my stupid fault, I never meant for any of this to happen\u2014"}}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
+Method: getUpdates
+HTTP Code: 200
+Response: {"ok":true,"result":[]}
